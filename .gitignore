@@ -1,0 +1,33 @@
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+*.tmp
+*.bak
+*.swp
+~$*
+
+# Dependencies & build caches (never commit)
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Logs & local secrets
+*.log
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+token.json

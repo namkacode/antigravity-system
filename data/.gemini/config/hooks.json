@@ -1,0 +1,27 @@
+{
+  "self-learning-session-start": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python D:\\skill\\harness\\session_start.py",
+        "timeout": 5
+      }
+    ]
+  },
+  "anti-split-brain-skill-guard": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "read_file|view_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python D:\\skill\\harness\\pre_tool_guard.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
